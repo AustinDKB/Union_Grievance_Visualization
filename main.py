@@ -1,25 +1,3 @@
-"""
-TYPES OF GRIEVANCES: ( Lower number in brackets = more common )
-1. Collective Bargaining Agreement Violations (2 )
-2. Disciplinary Grievances (1)
-3. Health and Safety (3)
-4. Discrimination and Harassment(6)
-5. Management Rights Disputes (4)
-6. Past Practice (5)
-
-Typical Stages to a Grievance:
-1. Filing the Grievance (Should be short duration usually but can vary widely depending on complexity and how busy the union is
-2. Investigation
-3. Waiting for Employer Response (Likely largely varient and higher chance of being LONG duration
-4. Waiting on Arbitration Scheduling ( Can be lengthy)
-- Meetings inbetween any stages
-
-SORT DATA BY IMPACT LEVEL:
-VOLUME  OF GRIEVANCE TYPE * AVERAGE DURATION IN DAYS * 10% = IMPACT LEVEL (WHERE WE CAN SAVE THE MOST TIME!)
-SORT BY HIGHEST IMPACT LEVEL FIRST
-"""
-### HYPOTHETIS THE FASTER THAT A GRIEVANCE CAN BE RESOLVED THE BETTER IT IS FOR THE MEMEBRS AND THE UNION AS A WHOLE
-
 import matplotlib.pyplot as plt
 import pandas as pd
 from pypalettes import load_cmap
